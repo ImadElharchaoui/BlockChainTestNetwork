@@ -1,0 +1,25 @@
+name: tp8
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.1.2
+  web3dart: ^2.7.1
+  http: ^1.2.1
+  web_socket_channel: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - src/artifacts/HelloWorld.json
